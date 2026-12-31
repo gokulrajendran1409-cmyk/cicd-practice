@@ -26,6 +26,12 @@ jobs:
           echo "Current directory:"
           pwd
 
+      - name: Explore environment variables
+        run: |
+          echo "Runner OS: $RUNNER_OS"
+          echo "Temporary directory: $RUNNER_TEMP"
+          echo "Workspace: $GITHUB_WORKSPACE"
+
       - name: Set up Python
 
         uses: actions/setup-python@v5
