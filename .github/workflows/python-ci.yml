@@ -37,7 +37,7 @@ jobs:
 
   report:
     needs: test
-    if: github.ref == 'refs/heads/main'
+    if: always()
     runs-on: ubuntu-latest
     steps:
       - name: Show success message
