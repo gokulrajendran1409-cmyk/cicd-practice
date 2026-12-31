@@ -32,3 +32,10 @@ jobs:
 
       - name: Run tests
         run: pytest -v
+
+  report:
+    needs: test
+    runs-on: ubuntu-latest
+    steps:
+      - name: Show success message
+        run: echo"tests completed successfully!"
