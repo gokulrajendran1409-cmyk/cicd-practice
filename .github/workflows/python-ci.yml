@@ -19,6 +19,13 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v4
 
+      - name: Check runner information
+        run: |
+          echo "Operating System:"
+          uname -a
+          echo "Current directory:"
+          pwd
+
       - name: Set up Python
 
         uses: actions/setup-python@v5
