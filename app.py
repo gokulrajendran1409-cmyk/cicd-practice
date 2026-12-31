@@ -1,6 +1,11 @@
-def greet():
-	return "hello from CICD"
+from flask import Flask
 
-print(greet())
+app = Flask(__name__)
 
-# Testing GitHub Actions branch conditions
+@app.route("/")
+def home():
+    return "Hello! My Flask application is updated through CD."
+@app.route("/health")
+def health():
+    return {"status": "healthy"}
+
